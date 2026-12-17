@@ -171,7 +171,7 @@ tr.content:hover
 
 td.content:hover
 	{
-		width: 50%;
+
 		font-style: italic;
 
 		
@@ -209,7 +209,7 @@ tr.contact:hover
 
 td.contact, th.contact:hover
 	{
-		width: 50%;
+
 		font-style: italic;
 
 	}
