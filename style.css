@@ -173,9 +173,9 @@ td.content:hover
 	{
 		width: 50%;
 		font-style: italic;
-		font-size: 18px;
+
 		
-		height: 30px;
+
 		background-color: #DCDCDC;
 	}
 
@@ -203,7 +203,7 @@ table.contact
 tr.contact:hover
 	{
 		background-color: #DCDCDC;
-		height: 30px;
+
 		
 	}
 
@@ -211,7 +211,7 @@ td.contact, th.contact:hover
 	{
 		width: 50%;
 		font-style: italic;
-		font-size: 14px;
+
 	}
 
 
